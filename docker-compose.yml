@@ -1,6 +1,6 @@
 services:
   app:
-    image: laravelsail/php83
+    image: laravelsail/php83-composer
     container_name: mmmda-app
     restart: always
     working_dir: /var/www/html
